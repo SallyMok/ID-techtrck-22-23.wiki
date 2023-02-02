@@ -1,7 +1,8 @@
 ## D3
 
 Om de scatterplot grafiek te maken, heb ik D3 hiervoor gebruikt. In de grafiek heb ik een tooltip gebruik, wanneer de gebruiker over een cirkel hovert dat er dan metadata van de anime tevoorschijn komt. Eerst zou ik met mijn concept de top 10 meest bekeken anime tonen, maar in Myanimelist worden de anime gerangschikt op meeste stemmen en niet meest bekeken. En in plaats van alleen 10 anime te laten zien, laat ik nu 25 zien, want anders wordt de grafiek erg klein.
-<img width="1764" alt="Schermafbeelding 2023-02-02 om 10 59 50" src="https://user-images.githubusercontent.com/90249080/216299977-6855e991-3c08-45be-a667-62203163b836.png">
+<img width="1416" alt="Schermafbeelding 2023-02-02 om 09 51 52" src="https://user-images.githubusercontent.com/90249080/216300397-f1b21b35-cfe1-41ec-a126-05fb62b9daa2.png">
+
 
 ## Code van D3 en functies
 
