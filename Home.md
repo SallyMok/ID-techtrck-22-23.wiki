@@ -1,1 +1,2 @@
-Welcome to the ID-techtrck-22-23 wiki!
+<img width="1416" alt="Schermafbeelding 2023-02-02 om 09 51 52" src="https://user-images.githubusercontent.com/90249080/216282536-249b937b-859f-4953-8e7a-e0ea9dccfb40.png">
+Voor het project heb ik een scatterplot grafiek gemaakt voor anime. Deze data heb ik gehaald van Myanimelist.
